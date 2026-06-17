@@ -16,13 +16,19 @@ What it does in order:
 
 Step | Action
 
--- 1 Kills all Edge/WebView/EdgeUpdate processes
--- 2 Disables Edge update services
--- 3 Takes ownership via takeown + icacls, then deletes all Edge folders
--- 4 Runs the official setup.exe with --force-uninstall
--- 5 Removes AppX & provisioned packages
--- 6 Purges registry keys, scheduled tasks, startup entries
--- 7 Sets Group Policy to block Edge from reinstalling via Windows Update
+--1 Kills all Edge/WebView/EdgeUpdate processes
+
+--2 Disables Edge update services
+
+--3 Takes ownership via takeown + icacls, then deletes all Edge folders
+
+--4 Runs the official setup.exe with --force-uninstall
+
+--5 Removes AppX & provisioned packages
+
+--6 Purges registry keys, scheduled tasks, startup entries
+
+--7 Sets Group Policy to block Edge from reinstalling via Windows Update
 
 A few honest warnings:
 
