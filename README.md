@@ -1,4 +1,5 @@
-# Win11-EdgeBGone
+# Win11-EdgeBGone 
+[![Downloads for 1.0.0](https://img.shields.io/github/downloads/Partakithware/Win11-EdgeBGone/1.0.0/total)](https://github.com/Partakithware/Win11-EdgeBGone/releases/tag/1.0.0)
 Force remove Microsoft Edge from Windows 11. 
 
 Extract script from zip file or download raw from here.
